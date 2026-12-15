@@ -1,11 +1,14 @@
 {
-  "generated_at": "2026-12-07T23:39:49.343652+00:00",
+  "generated_at": "2026-12-15T07:24:13.042046+00:00",
   "insights": {
     "top_title_words": [
-      "india",
       "russia",
+      "india",
       "ukraine",
       "war",
+      "why",
+      "nato",
+      "team",
       "drone",
       "technology",
       "modern",
@@ -13,36 +16,33 @@
       "khan",
       "sir",
       "russiaukrainewar",
-      "why",
-      "fears",
-      "nato",
-      "borders"
+      "surrounds"
     ],
     "top_hashtags": [
       "geopolitics",
       "mapolitik",
-      "indiapakistan",
       "shorts",
-      "worldpolitics",
+      "currentaffairs",
+      "defencenews",
+      "geography",
       "map",
       "india",
-      "currentaffairs",
-      "internationalrelations",
-      "defencenews",
-      "indiangeography",
-      "indiamap",
+      "indiapakistan",
       "russiaukrainewar",
       "dronetechnology",
-      "dronewarfare"
+      "dronewarfare",
+      "khansir",
+      "kgs",
+      "modernwarfare"
     ],
-    "avg_title_length_chars": 61.7,
-    "avg_title_length_words": 9.5,
+    "avg_title_length_chars": 59.4,
+    "avg_title_length_words": 9.1,
     "sample_size": 10,
     "hook_patterns": {
-      "avg_hook_length_words": 14.4,
-      "pct_hooks_are_questions": 20,
-      "pct_hooks_start_with_number": 10,
-      "pct_hooks_start_with_question_word": 0,
+      "avg_hook_length_words": 15.3,
+      "pct_hooks_are_questions": 40,
+      "pct_hooks_start_with_number": 0,
+      "pct_hooks_start_with_question_word": 20,
       "sample_size": 10,
       "source": "video descriptions"
     }
